@@ -7,13 +7,13 @@ public class Main {
     public static void main(String[] args) {
 
         Reproductor reproductor = new Reproductor();
-        reproductor.cargarCancion("Bohemian Rhapsody - Queen");
+        reproductor.cargarCancion("Candela - Ñengo Flow");
 
         System.out.println("\n" + "=".repeat(50));
 
-        reproductor.reproducir();  // Detenido → Reproduciendo
-        reproductor.reproducir();  // Pausado → Reproduciendo
-        reproductor.detener();     // Reproduciendo → Detenido
+        reproductor.reproducir();  // detenido - reproduciendo
+        reproductor.reproducir();  // pausado -  reproduciendo
+        reproductor.detener();     // eproduciendo - detenido
 
         System.out.println("\n" + "=".repeat(50));
 
